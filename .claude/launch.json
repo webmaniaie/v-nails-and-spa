@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "diamond-nails-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 4321,
+      "cwd": "/Users/platoncuz/Library/CloudStorage/GoogleDrive-medvedev.platonwork@gmail.com/.shortcut-targets-by-id/19TxqkQFsE52vUcZ_2NADanpe_40DP_ph/webmania/clients website/diamond-nails-and-spa"
+    }
+  ]
+}
